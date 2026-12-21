@@ -1,0 +1,17 @@
+{
+  "name": "crea-agente-web",
+  "tagline": "Tu asistente de IA en tu sitio web",
+  "colors": {
+    "background": "#0E0513",
+    "surface": "#2E0D2B",
+    "text": "#FAF3F9",
+    "muted": "#C09DBD",
+    "accent": "#FFB52E",
+    "accent2": "#7A1FA2",
+    "blue": "#D81E66",
+    "online": "#3DF0A8"
+  },
+  "fonts": { "display": "JetBrains Mono", "body": "Open Sans" },
+  "radius": 28,
+  "style": "Técnico oscuro, acento turquesa, azul a morado en fondos, monoespaciada en títulos y terminal."
+}

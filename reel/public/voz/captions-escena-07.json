@@ -1,0 +1,247 @@
+[
+ {
+  "text": " Tú",
+  "startMs": 0,
+  "endMs": 96,
+  "timestampMs": 0,
+  "confidence": null
+ },
+ {
+  "text": " eliges",
+  "startMs": 107,
+  "endMs": 509,
+  "timestampMs": 107,
+  "confidence": null
+ },
+ {
+  "text": " el",
+  "startMs": 520,
+  "endMs": 609,
+  "timestampMs": 520,
+  "confidence": null
+ },
+ {
+  "text": " modelo.",
+  "startMs": 620,
+  "endMs": 1022,
+  "timestampMs": 620,
+  "confidence": null
+ },
+ {
+  "text": " Haiku",
+  "startMs": 1787,
+  "endMs": 2110,
+  "timestampMs": 1787,
+  "confidence": null
+ },
+ {
+  "text": " para",
+  "startMs": 2121,
+  "endMs": 2289,
+  "timestampMs": 2121,
+  "confidence": null
+ },
+ {
+  "text": " empezar,",
+  "startMs": 2300,
+  "endMs": 2713,
+  "timestampMs": 2300,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 2936,
+  "endMs": 2970,
+  "timestampMs": 2936,
+  "confidence": null
+ },
+ {
+  "text": " Sonnet",
+  "startMs": 2981,
+  "endMs": 3305,
+  "timestampMs": 2981,
+  "confidence": null
+ },
+ {
+  "text": " si",
+  "startMs": 3316,
+  "endMs": 3438,
+  "timestampMs": 3316,
+  "confidence": null
+ },
+ {
+  "text": " necesitas",
+  "startMs": 3450,
+  "endMs": 4008,
+  "timestampMs": 3450,
+  "confidence": null
+ },
+ {
+  "text": " respuestas",
+  "startMs": 4019,
+  "endMs": 4555,
+  "timestampMs": 4019,
+  "confidence": null
+ },
+ {
+  "text": " más",
+  "startMs": 4566,
+  "endMs": 4778,
+  "timestampMs": 4566,
+  "confidence": null
+ },
+ {
+  "text": " elaboradas.",
+  "startMs": 4789,
+  "endMs": 5459,
+  "timestampMs": 4789,
+  "confidence": null
+ },
+ {
+  "text": " El",
+  "startMs": 6229,
+  "endMs": 6396,
+  "timestampMs": 6229,
+  "confidence": null
+ },
+ {
+  "text": " agente",
+  "startMs": 6407,
+  "endMs": 6775,
+  "timestampMs": 6407,
+  "confidence": null
+ },
+ {
+  "text": " usa",
+  "startMs": 6787,
+  "endMs": 7021,
+  "timestampMs": 6787,
+  "confidence": null
+ },
+ {
+  "text": " tu",
+  "startMs": 7032,
+  "endMs": 7133,
+  "timestampMs": 7032,
+  "confidence": null
+ },
+ {
+  "text": " propia",
+  "startMs": 7144,
+  "endMs": 7467,
+  "timestampMs": 7144,
+  "confidence": null
+ },
+ {
+  "text": " llave,",
+  "startMs": 7479,
+  "endMs": 7780,
+  "timestampMs": 7479,
+  "confidence": null
+ },
+ {
+  "text": " con",
+  "startMs": 7970,
+  "endMs": 8148,
+  "timestampMs": 7970,
+  "confidence": null
+ },
+ {
+  "text": " saldo",
+  "startMs": 8159,
+  "endMs": 8461,
+  "timestampMs": 8159,
+  "confidence": null
+ },
+ {
+  "text": " desde",
+  "startMs": 8472,
+  "endMs": 8717,
+  "timestampMs": 8472,
+  "confidence": null
+ },
+ {
+  "text": " cinco",
+  "startMs": 8729,
+  "endMs": 9063,
+  "timestampMs": 8729,
+  "confidence": null
+ },
+ {
+  "text": " dólares.",
+  "startMs": 9075,
+  "endMs": 9633,
+  "timestampMs": 9075,
+  "confidence": null
+ },
+ {
+  "text": " Y",
+  "startMs": 10403,
+  "endMs": 10514,
+  "timestampMs": 10403,
+  "confidence": null
+ },
+ {
+  "text": " para",
+  "startMs": 10526,
+  "endMs": 10726,
+  "timestampMs": 10526,
+  "confidence": null
+ },
+ {
+  "text": " instalarlo",
+  "startMs": 10738,
+  "endMs": 11284,
+  "timestampMs": 10738,
+  "confidence": null
+ },
+ {
+  "text": " necesitas",
+  "startMs": 11296,
+  "endMs": 11887,
+  "timestampMs": 11296,
+  "confidence": null
+ },
+ {
+  "text": " un",
+  "startMs": 11898,
+  "endMs": 12021,
+  "timestampMs": 11898,
+  "confidence": null
+ },
+ {
+  "text": " plan",
+  "startMs": 12032,
+  "endMs": 12233,
+  "timestampMs": 12032,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 12244,
+  "endMs": 12345,
+  "timestampMs": 12244,
+  "confidence": null
+ },
+ {
+  "text": " pago",
+  "startMs": 12356,
+  "endMs": 12624,
+  "timestampMs": 12356,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 12635,
+  "endMs": 12724,
+  "timestampMs": 12635,
+  "confidence": null
+ },
+ {
+  "text": " Claude.",
+  "startMs": 12735,
+  "endMs": 13070,
+  "timestampMs": 12735,
+  "confidence": null
+ }
+]

@@ -1,0 +1,21 @@
+Son las 11 de la noche. Un cliente está a punto de elegirte, pero tiene dudas sobre tus precios y servicios. Y en tu sitio no hay a quién preguntarle.
+
+Hice crea-agente-web, una skill para Claude Code que le pone a tu sitio un chat con IA que responde con la información de tu negocio.
+
+Qué hace
+· Te guía por 8 fases, de la instalación a publicar.
+· Si no tienes sitio, te construye uno sencillo.
+· Filtra bots, limita mensajes por minuto y tiene tope diario.
+· Con Claude Haiku, unas 1,000 conversaciones cuestan alrededor de 3 dólares.
+
+Qué necesitas
+· Tu propia llave, con saldo desde 5 dólares, para las conversaciones del agente.
+· Un plan de pago de Claude, para instalarlo con Claude Code.
+
+El código es abierto, con licencia MIT. Enlace en la bio.
+
+Este video está hecho con código para el reto de Todo de IA. Los negocios que aparecen son ejemplos ficticios.
+
+¿Qué es lo que más te preguntan tus clientes? Te leo en los comentarios.
+
+#ClaudeCode #InteligenciaArtificial #ChatbotIA #NegociosLocales #Remotion

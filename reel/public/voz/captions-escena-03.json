@@ -1,0 +1,317 @@
+[
+ {
+  "text": " Responde",
+  "startMs": 0,
+  "endMs": 445,
+  "timestampMs": 0,
+  "confidence": null
+ },
+ {
+  "text": " con",
+  "startMs": 456,
+  "endMs": 590,
+  "timestampMs": 456,
+  "confidence": null
+ },
+ {
+  "text": " la",
+  "startMs": 601,
+  "endMs": 657,
+  "timestampMs": 601,
+  "confidence": null
+ },
+ {
+  "text": " información",
+  "startMs": 668,
+  "endMs": 1226,
+  "timestampMs": 668,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 1238,
+  "endMs": 1338,
+  "timestampMs": 1238,
+  "confidence": null
+ },
+ {
+  "text": " tu",
+  "startMs": 1349,
+  "endMs": 1450,
+  "timestampMs": 1349,
+  "confidence": null
+ },
+ {
+  "text": " negocio.",
+  "startMs": 1461,
+  "endMs": 1918,
+  "timestampMs": 1461,
+  "confidence": null
+ },
+ {
+  "text": " En",
+  "startMs": 2683,
+  "endMs": 2839,
+  "timestampMs": 2683,
+  "confidence": null
+ },
+ {
+  "text": " un",
+  "startMs": 2850,
+  "endMs": 2951,
+  "timestampMs": 2850,
+  "confidence": null
+ },
+ {
+  "text": " consultorio,",
+  "startMs": 2962,
+  "endMs": 3632,
+  "timestampMs": 2962,
+  "confidence": null
+ },
+ {
+  "text": " da",
+  "startMs": 3877,
+  "endMs": 3989,
+  "timestampMs": 3877,
+  "confidence": null
+ },
+ {
+  "text": " el",
+  "startMs": 4000,
+  "endMs": 4089,
+  "timestampMs": 4000,
+  "confidence": null
+ },
+ {
+  "text": " precio",
+  "startMs": 4100,
+  "endMs": 4435,
+  "timestampMs": 4100,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 4446,
+  "endMs": 4547,
+  "timestampMs": 4446,
+  "confidence": null
+ },
+ {
+  "text": " una",
+  "startMs": 4558,
+  "endMs": 4759,
+  "timestampMs": 4558,
+  "confidence": null
+ },
+ {
+  "text": " limpieza.",
+  "startMs": 4770,
+  "endMs": 5328,
+  "timestampMs": 4770,
+  "confidence": null
+ },
+ {
+  "text": " En",
+  "startMs": 6098,
+  "endMs": 6255,
+  "timestampMs": 6098,
+  "confidence": null
+ },
+ {
+  "text": " una",
+  "startMs": 6266,
+  "endMs": 6411,
+  "timestampMs": 6266,
+  "confidence": null
+ },
+ {
+  "text": " cafetería,",
+  "startMs": 6422,
+  "endMs": 7002,
+  "timestampMs": 6422,
+  "confidence": null
+ },
+ {
+  "text": " dice",
+  "startMs": 7315,
+  "endMs": 7549,
+  "timestampMs": 7315,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 7560,
+  "endMs": 7605,
+  "timestampMs": 7560,
+  "confidence": null
+ },
+ {
+  "text": " qué",
+  "startMs": 7616,
+  "endMs": 7750,
+  "timestampMs": 7616,
+  "confidence": null
+ },
+ {
+  "text": " hora",
+  "startMs": 7761,
+  "endMs": 8018,
+  "timestampMs": 7761,
+  "confidence": null
+ },
+ {
+  "text": " abren.",
+  "startMs": 8029,
+  "endMs": 8364,
+  "timestampMs": 8029,
+  "confidence": null
+ },
+ {
+  "text": " En",
+  "startMs": 9134,
+  "endMs": 9290,
+  "timestampMs": 9134,
+  "confidence": null
+ },
+ {
+  "text": " un",
+  "startMs": 9301,
+  "endMs": 9402,
+  "timestampMs": 9301,
+  "confidence": null
+ },
+ {
+  "text": " gimnasio,",
+  "startMs": 9413,
+  "endMs": 9982,
+  "timestampMs": 9413,
+  "confidence": null
+ },
+ {
+  "text": " explica",
+  "startMs": 10205,
+  "endMs": 10708,
+  "timestampMs": 10205,
+  "confidence": null
+ },
+ {
+  "text": " la",
+  "startMs": 10719,
+  "endMs": 10797,
+  "timestampMs": 10719,
+  "confidence": null
+ },
+ {
+  "text": " inscripción.",
+  "startMs": 10808,
+  "endMs": 11478,
+  "timestampMs": 10808,
+  "confidence": null
+ },
+ {
+  "text": " Y",
+  "startMs": 12248,
+  "endMs": 12359,
+  "timestampMs": 12248,
+  "confidence": null
+ },
+ {
+  "text": " si",
+  "startMs": 12371,
+  "endMs": 12516,
+  "timestampMs": 12371,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 12527,
+  "endMs": 12672,
+  "timestampMs": 12527,
+  "confidence": null
+ },
+ {
+  "text": " tiene",
+  "startMs": 12683,
+  "endMs": 12917,
+  "timestampMs": 12683,
+  "confidence": null
+ },
+ {
+  "text": " un",
+  "startMs": 12929,
+  "endMs": 13040,
+  "timestampMs": 12929,
+  "confidence": null
+ },
+ {
+  "text": " dato,",
+  "startMs": 13051,
+  "endMs": 13364,
+  "timestampMs": 13051,
+  "confidence": null
+ },
+ {
+  "text": " lo",
+  "startMs": 13665,
+  "endMs": 13732,
+  "timestampMs": 13665,
+  "confidence": null
+ },
+ {
+  "text": " dice",
+  "startMs": 13743,
+  "endMs": 14045,
+  "timestampMs": 13743,
+  "confidence": null
+ },
+ {
+  "text": " y",
+  "startMs": 14056,
+  "endMs": 14123,
+  "timestampMs": 14056,
+  "confidence": null
+ },
+ {
+  "text": " da",
+  "startMs": 14134,
+  "endMs": 14257,
+  "timestampMs": 14134,
+  "confidence": null
+ },
+ {
+  "text": " el",
+  "startMs": 14268,
+  "endMs": 14346,
+  "timestampMs": 14268,
+  "confidence": null
+ },
+ {
+  "text": " contacto",
+  "startMs": 14357,
+  "endMs": 14837,
+  "timestampMs": 14357,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 14848,
+  "endMs": 14949,
+  "timestampMs": 14848,
+  "confidence": null
+ },
+ {
+  "text": " una",
+  "startMs": 14960,
+  "endMs": 15172,
+  "timestampMs": 14960,
+  "confidence": null
+ },
+ {
+  "text": " persona.",
+  "startMs": 15183,
+  "endMs": 15708,
+  "timestampMs": 15183,
+  "confidence": null
+ }
+]

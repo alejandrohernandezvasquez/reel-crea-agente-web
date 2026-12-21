@@ -1,0 +1,142 @@
+[
+ {
+  "text": " Cierra",
+  "startMs": 0,
+  "endMs": 339,
+  "timestampMs": 0,
+  "confidence": null
+ },
+ {
+  "text": " la",
+  "startMs": 350,
+  "endMs": 451,
+  "timestampMs": 350,
+  "confidence": null
+ },
+ {
+  "text": " página",
+  "startMs": 462,
+  "endMs": 886,
+  "timestampMs": 462,
+  "confidence": null
+ },
+ {
+  "text": " y",
+  "startMs": 897,
+  "endMs": 964,
+  "timestampMs": 897,
+  "confidence": null
+ },
+ {
+  "text": " busca",
+  "startMs": 975,
+  "endMs": 1332,
+  "timestampMs": 975,
+  "confidence": null
+ },
+ {
+  "text": " otra",
+  "startMs": 1344,
+  "endMs": 1544,
+  "timestampMs": 1344,
+  "confidence": null
+ },
+ {
+  "text": " opción.",
+  "startMs": 1556,
+  "endMs": 1968,
+  "timestampMs": 1556,
+  "confidence": null
+ },
+ {
+  "text": " Con",
+  "startMs": 2733,
+  "endMs": 2901,
+  "timestampMs": 2733,
+  "confidence": null
+ },
+ {
+  "text": " un",
+  "startMs": 2912,
+  "endMs": 3023,
+  "timestampMs": 2912,
+  "confidence": null
+ },
+ {
+  "text": " agente,",
+  "startMs": 3035,
+  "endMs": 3436,
+  "timestampMs": 3035,
+  "confidence": null
+ },
+ {
+  "text": " le",
+  "startMs": 3726,
+  "endMs": 3816,
+  "timestampMs": 3726,
+  "confidence": null
+ },
+ {
+  "text": " pregunta",
+  "startMs": 3827,
+  "endMs": 4218,
+  "timestampMs": 3827,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 4229,
+  "endMs": 4262,
+  "timestampMs": 4229,
+  "confidence": null
+ },
+ {
+  "text": " tu",
+  "startMs": 4273,
+  "endMs": 4385,
+  "timestampMs": 4273,
+  "confidence": null
+ },
+ {
+  "text": " sitio",
+  "startMs": 4396,
+  "endMs": 4742,
+  "timestampMs": 4396,
+  "confidence": null
+ },
+ {
+  "text": " y",
+  "startMs": 4753,
+  "endMs": 4820,
+  "timestampMs": 4753,
+  "confidence": null
+ },
+ {
+  "text": " tu",
+  "startMs": 4831,
+  "endMs": 4943,
+  "timestampMs": 4831,
+  "confidence": null
+ },
+ {
+  "text": " sitio",
+  "startMs": 4954,
+  "endMs": 5278,
+  "timestampMs": 4954,
+  "confidence": null
+ },
+ {
+  "text": " le",
+  "startMs": 5289,
+  "endMs": 5378,
+  "timestampMs": 5289,
+  "confidence": null
+ },
+ {
+  "text": " contesta.",
+  "startMs": 5389,
+  "endMs": 5936,
+  "timestampMs": 5389,
+  "confidence": null
+ }
+]

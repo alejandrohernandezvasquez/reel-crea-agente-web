@@ -1,0 +1,275 @@
+[
+ {
+  "text": " El",
+  "startMs": 0,
+  "endMs": 128,
+  "timestampMs": 0,
+  "confidence": null
+ },
+ {
+  "text": " código",
+  "startMs": 139,
+  "endMs": 474,
+  "timestampMs": 139,
+  "confidence": null
+ },
+ {
+  "text": " es",
+  "startMs": 485,
+  "endMs": 597,
+  "timestampMs": 485,
+  "confidence": null
+ },
+ {
+  "text": " abierto",
+  "startMs": 608,
+  "endMs": 1021,
+  "timestampMs": 608,
+  "confidence": null
+ },
+ {
+  "text": " y",
+  "startMs": 1032,
+  "endMs": 1121,
+  "timestampMs": 1032,
+  "confidence": null
+ },
+ {
+  "text": " el",
+  "startMs": 1132,
+  "endMs": 1222,
+  "timestampMs": 1132,
+  "confidence": null
+ },
+ {
+  "text": " enlace",
+  "startMs": 1233,
+  "endMs": 1612,
+  "timestampMs": 1233,
+  "confidence": null
+ },
+ {
+  "text": " está",
+  "startMs": 1624,
+  "endMs": 1858,
+  "timestampMs": 1624,
+  "confidence": null
+ },
+ {
+  "text": " en",
+  "startMs": 1869,
+  "endMs": 1936,
+  "timestampMs": 1869,
+  "confidence": null
+ },
+ {
+  "text": " mi",
+  "startMs": 1947,
+  "endMs": 2048,
+  "timestampMs": 1947,
+  "confidence": null
+ },
+ {
+  "text": " perfil.",
+  "startMs": 2059,
+  "endMs": 2505,
+  "timestampMs": 2059,
+  "confidence": null
+ },
+ {
+  "text": " Este",
+  "startMs": 3281,
+  "endMs": 3538,
+  "timestampMs": 3281,
+  "confidence": null
+ },
+ {
+  "text": " video",
+  "startMs": 3549,
+  "endMs": 3895,
+  "timestampMs": 3549,
+  "confidence": null
+ },
+ {
+  "text": " también",
+  "startMs": 3906,
+  "endMs": 4252,
+  "timestampMs": 3906,
+  "confidence": null
+ },
+ {
+  "text": " está",
+  "startMs": 4263,
+  "endMs": 4531,
+  "timestampMs": 4263,
+  "confidence": null
+ },
+ {
+  "text": " hecho",
+  "startMs": 4542,
+  "endMs": 4754,
+  "timestampMs": 4542,
+  "confidence": null
+ },
+ {
+  "text": " con",
+  "startMs": 4765,
+  "endMs": 4933,
+  "timestampMs": 4765,
+  "confidence": null
+ },
+ {
+  "text": " código,",
+  "startMs": 4944,
+  "endMs": 5368,
+  "timestampMs": 4944,
+  "confidence": null
+ },
+ {
+  "text": " para",
+  "startMs": 5603,
+  "endMs": 5792,
+  "timestampMs": 5603,
+  "confidence": null
+ },
+ {
+  "text": " el",
+  "startMs": 5803,
+  "endMs": 5882,
+  "timestampMs": 5803,
+  "confidence": null
+ },
+ {
+  "text": " reto",
+  "startMs": 5893,
+  "endMs": 6149,
+  "timestampMs": 5893,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 6161,
+  "endMs": 6272,
+  "timestampMs": 6161,
+  "confidence": null
+ },
+ {
+  "text": " Todo",
+  "startMs": 6283,
+  "endMs": 6551,
+  "timestampMs": 6283,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 6562,
+  "endMs": 6663,
+  "timestampMs": 6562,
+  "confidence": null
+ },
+ {
+  "text": " IA.",
+  "startMs": 6674,
+  "endMs": 7031,
+  "timestampMs": 6674,
+  "confidence": null
+ },
+ {
+  "text": " Ahora",
+  "startMs": 7812,
+  "endMs": 8103,
+  "timestampMs": 7812,
+  "confidence": null
+ },
+ {
+  "text": " dime",
+  "startMs": 8114,
+  "endMs": 8359,
+  "timestampMs": 8114,
+  "confidence": null
+ },
+ {
+  "text": " en",
+  "startMs": 8370,
+  "endMs": 8426,
+  "timestampMs": 8370,
+  "confidence": null
+ },
+ {
+  "text": " los",
+  "startMs": 8437,
+  "endMs": 8549,
+  "timestampMs": 8437,
+  "confidence": null
+ },
+ {
+  "text": " comentarios,",
+  "startMs": 8560,
+  "endMs": 9241,
+  "timestampMs": 8560,
+  "confidence": null
+ },
+ {
+  "text": " ¿qué",
+  "startMs": 9475,
+  "endMs": 9609,
+  "timestampMs": 9475,
+  "confidence": null
+ },
+ {
+  "text": " es",
+  "startMs": 9620,
+  "endMs": 9754,
+  "timestampMs": 9620,
+  "confidence": null
+ },
+ {
+  "text": " lo",
+  "startMs": 9765,
+  "endMs": 9844,
+  "timestampMs": 9765,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 9855,
+  "endMs": 9944,
+  "timestampMs": 9855,
+  "confidence": null
+ },
+ {
+  "text": " más",
+  "startMs": 9955,
+  "endMs": 10178,
+  "timestampMs": 9955,
+  "confidence": null
+ },
+ {
+  "text": " te",
+  "startMs": 10190,
+  "endMs": 10279,
+  "timestampMs": 10190,
+  "confidence": null
+ },
+ {
+  "text": " preguntan",
+  "startMs": 10290,
+  "endMs": 10725,
+  "timestampMs": 10290,
+  "confidence": null
+ },
+ {
+  "text": " tus",
+  "startMs": 10736,
+  "endMs": 10893,
+  "timestampMs": 10736,
+  "confidence": null
+ },
+ {
+  "text": " clientes?",
+  "startMs": 10904,
+  "endMs": 11495,
+  "timestampMs": 10904,
+  "confidence": null
+ }
+]

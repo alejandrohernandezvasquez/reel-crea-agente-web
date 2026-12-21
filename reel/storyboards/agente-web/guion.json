@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "nombre": "Gancho",
+  "hechos": "1",
+  "pantalla": "Reloj 11:00 p. m. · Página sin chat: busca precios y servicios y no encuentra a quién preguntar",
+  "texto": "Son las once de la noche. Un cliente está a punto de elegirte, pero tiene dudas sobre tus precios y servicios. Y en tu sitio no hay a quién preguntarle.",
+  "tts": "Son las once de la noche. Un cliente está a punto de elegirte, pero tiene dudas sobre tus precios y servicios. Y en tu sitio no hay a quién preguntarle."
+ },
+ {
+  "id": "02",
+  "nombre": "Contraste",
+  "hechos": "1",
+  "pantalla": "Sin agente: la página se apaga y se cae · Con agente: chat con la pregunta y la respuesta",
+  "texto": "Cierra la página y busca otra opción. Con un agente, le pregunta a tu sitio y tu sitio le contesta.",
+  "tts": "Cierra la página y busca otra opción. Con un agente, le pregunta a tu sitio y tu sitio le contesta."
+ },
+ {
+  "id": "03",
+  "nombre": "El agente en tres negocios",
+  "hechos": "1, 19, 20",
+  "pantalla": "Consultorio · Cafetería · Gimnasio · Ejemplos ficticios",
+  "texto": "Responde con la información de tu negocio. En un consultorio, da el precio de una limpieza. En una cafetería, dice a qué hora abren. En un gimnasio, explica la inscripción. Y si no tiene un dato, lo dice y da el contacto de una persona.",
+  "tts": "Responde con la información de tu negocio. En un consultorio, da el precio de una limpieza. En una cafetería, dice a qué hora abren. En un gimnasio, explica la inscripción. Y si no tiene un dato, lo dice y da el contacto de una persona."
+ },
+ {
+  "id": "04",
+  "nombre": "Revelado",
+  "hechos": "1, 2, 6",
+  "pantalla": "crea-agente-web · Skill de Claude Code",
+  "texto": "Lo pones con crea-agente-web, una skill que hice para Claude Code. Si ya tienes sitio, le agrega el chat. Si no tienes, te construye uno sencillo.",
+  "tts": "Lo pones con crea agente web, una eskil que hice para Clod Coud. Si ya tienes sitio, le agrega el chat. Si no tienes, te construye uno sencillo."
+ },
+ {
+  "id": "05",
+  "nombre": "Montaje",
+  "hechos": "2, 3, 4, 8",
+  "pantalla": "8 fases · Taller, Ruta, Cuentas, Entrevista, Conectar, Llave y prueba, Guardar, Publicar · No necesitas saber programar",
+  "texto": "Abres Claude Code, pegas un prompt y te guía por ocho fases. Elige contigo el camino, te entrevista sobre servicios, precios y horarios, conecta el chat y lo pruebas en tu computadora. Nada se publica hasta que tú dices que sí.",
+  "tts": "Abres Clod Coud, pegas un prompt y te guía por ocho fases. Elige contigo el camino, te entrevista sobre servicios, precios y horarios, conecta el chat y lo pruebas en tu computadora. Nada se publica hasta que tú dices que sí."
+ },
+ {
+  "id": "06",
+  "nombre": "Protección y costo",
+  "hechos": "9, 10, 11, 12",
+  "pantalla": "Anti-bots · 10 mensajes por minuto · Tope diario · ≈ 3 USD por 1,000 conversaciones",
+  "texto": "También cuida tu dinero. Filtra bots, limita los mensajes por minuto y tiene un tope diario. Con Claude Haiku, mil conversaciones cuestan alrededor de tres dólares.",
+  "tts": "También cuida tu dinero. Filtra bots, limita los mensajes por minuto y tiene un tope diario. Con Clod Jáiku, mil conversaciones cuestan alrededor de tres dólares."
+ },
+ {
+  "id": "07",
+  "nombre": "Modelo",
+  "hechos": "14, 15 y README 39 y 148",
+  "pantalla": "Haiku · Sonnet · Tu propia llave",
+  "texto": "Tú eliges el modelo. Haiku para empezar, o Sonnet si necesitas respuestas más elaboradas. El agente usa tu propia llave, con saldo desde cinco dólares. Y para instalarlo necesitas un plan de pago de Claude.",
+  "tts": "Tú eliges el modelo. Jáiku para empezar, o Sónet si necesitas respuestas más elaboradas. El agente usa tu propia llave, con saldo desde cinco dólares. Y para instalarlo necesitas un plan de pago de Clod."
+ },
+ {
+  "id": "08",
+  "nombre": "Cierre",
+  "hechos": "17, 18",
+  "pantalla": "¿Qué te preguntan más tus clientes? · crea-agente-web · Enlace en la bio · Reto de Todo de IA",
+  "texto": "El código es abierto y el enlace está en mi perfil. Este video también está hecho con código, para el reto de Todo de IA. Ahora dime en los comentarios, ¿qué es lo que más te preguntan tus clientes?",
+  "tts": "El código es abierto y el enlace está en mi perfil. Este video también está hecho con código, para el reto de Todo de IA. Ahora dime en los comentarios, ¿qué es lo que más te preguntan tus clientes?"
+ }
+]
