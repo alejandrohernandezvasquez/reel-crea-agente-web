@@ -1,0 +1,21 @@
+
+# --- proteger-repo: nada privado se versiona / nothing private is versioned ---
+.env
+.env.*
+!.env.example
+.dev.vars
+CLAUDE.local.md
+interno/
+datos-privados/
+.claude/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.pypirc
+.netrc
+*.log
+.DS_Store
+Thumbs.db
