@@ -12,7 +12,8 @@ Se trabajaron dos versiones con el mismo guion, voz, tiempos y movimiento. Solo 
 
 | Mundo | Brasa, la versión publicada |
 |---|---|
-| <img src="docs/portada-mundo.jpg" width="300" alt="Portada de la versión Mundo"> | <img src="docs/portada-brasa.jpg" width="300" alt="Portada de la versión Brasa"> |
+| <a href="https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-mundo.mp4"><img src="docs/portada-mundo.jpg" width="300" alt="Portada de la versión Mundo"></a> | <a href="https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-brasa.mp4"><img src="docs/portada-brasa.jpg" width="300" alt="Portada de la versión Brasa"></a> |
+| [Descargar el video Mundo](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-mundo.mp4) (MP4, 75 MB) | [Descargar el video Brasa](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-brasa.mp4) (MP4, 81 MB) |
 | Turquesa y morado, los colores de la marca crea-agente-web | Ámbar, magenta y violeta |
 
 | Uso | Mundo | Brasa |
@@ -24,7 +25,7 @@ Se trabajaron dos versiones con el mismo guion, voz, tiempos y movimiento. Solo 
 
 El código del reel se escribió una sola vez en la versión Mundo. `reel/herramientas/tema.py brasa` crea la versión Brasa cambiando solo los colores y comprueba que textos, tiempos y movimiento quedan idénticos.
 
-Las dos duran 95.8 s y se exportaron en H.264 a 1080 x 1920, 30 fps, con el audio a -14 LUFS. Los MP4 no vienen en el repo porque pesan unos 80 MB cada uno. La versión Brasa se entregó en la plataforma del reto.
+Las dos duran 95.8 s y se exportaron en H.264 a 1080 x 1920, 30 fps, con el audio a -14 LUFS. Los MP4 están en el [Release v1.0](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/tag/v1.0) y no dentro del repo, para que clonarlo sea ligero. Brasa es la versión que se presenta en el reto.
 
 ## Cómo se hizo
 
