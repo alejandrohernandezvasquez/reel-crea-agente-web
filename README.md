@@ -6,11 +6,25 @@ Reel vertical para Instagram hecho solo con código, para el reto **Replica una 
 
 Todo se hizo con **Claude Code** y **[Motion Architect](https://github.com/soyenriquerocha/motion-architect) de Enrique Rocha**. Motion Architect es la skill y el estudio Remotion que hicieron posible el reel. No se grabó video con cámara ni se usó ningún generador de video con IA.
 
+## Versión 2, con música
+
+Enrique Rocha amplió la fecha del reto al 25 de diciembre y con ese tiempo el reel recibió una mejora: música original, más sonidos y efectos visuales en los momentos clave. El guion, la voz, los tiempos y los colores son los mismos.
+
+| Mundo | Brasa, la versión que se presenta |
+|---|---|
+| [Descargar Mundo v2](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v2.0/reel-crea-agente-web-mundo-v2.mp4) | [Descargar Brasa v2](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v2.0/reel-crea-agente-web-brasa-v2.mp4) |
+
+- **Prompt de mejora.** [`PROMPT-MEJORA-V2.txt`](PROMPT-MEJORA-V2.txt) es la instrucción completa. Se usa después del prompt inicial.
+- **Música.** [`musica.py`](reel/herramientas/musica.py) la compone con Python y numpy, sin pistas de terceros. Lee la voz para que cada cambio de escena caiga en un golpe.
+- **Efectos.** [`Destellos.tsx`](reel/src/compositions/agente-web/Destellos.tsx) tiene las chispas, los aros, los barridos de luz y el latido del fondo. El detalle está en [`storyboard-v2.md`](reel/storyboards/agente-web/storyboard-v2.md).
+
+La versión 1 sigue completa en este repo y en el [Release v1.0](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/tag/v1.0). Lo que sigue la describe.
+
 ## Las dos versiones
 
 Se trabajaron dos versiones con el mismo guion, voz, tiempos y movimiento. Solo cambia la colorimetría.
 
-| Mundo | Brasa, la versión publicada |
+| Mundo | Brasa, la primera entrega |
 |---|---|
 | <a href="https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-mundo.mp4"><img src="docs/portada-mundo.jpg" width="300" alt="Portada de la versión Mundo"></a> | <a href="https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-brasa.mp4"><img src="docs/portada-brasa.jpg" width="300" alt="Portada de la versión Brasa"></a> |
 | [Descargar el video Mundo](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-mundo.mp4) (MP4, 75 MB) | [Descargar el video Brasa](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/download/v1.0/reel-crea-agente-web-brasa.mp4) (MP4, 81 MB) |
@@ -25,7 +39,7 @@ Se trabajaron dos versiones con el mismo guion, voz, tiempos y movimiento. Solo 
 
 El código del reel se escribió una sola vez en la versión Mundo. `reel/herramientas/tema.py brasa` crea la versión Brasa cambiando solo los colores y comprueba que textos, tiempos y movimiento quedan idénticos.
 
-Las dos duran 95.8 s y se exportaron en H.264 a 1080 x 1920, 30 fps, con el audio a -14 LUFS. Los MP4 están en el [Release v1.0](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/tag/v1.0) y no dentro del repo, para que clonarlo sea ligero. Brasa es la versión que se presenta en el reto.
+Las dos duran 95.8 s y se exportaron en H.264 a 1080 x 1920, 30 fps, con el audio a -14 LUFS. Los MP4 están en el [Release v1.0](https://github.com/alejandrohernandezvasquez/reel-crea-agente-web/releases/tag/v1.0) y no dentro del repo, para que clonarlo sea ligero. Brasa fue la primera entrega del reto.
 
 ## Cómo se hizo
 
@@ -43,8 +57,10 @@ Las dos duran 95.8 s y se exportaron en H.264 a 1080 x 1920, 30 fps, con el audi
 | Ruta | Qué es |
 |---|---|
 | `PROMPT-INICIAL-RETO-TODO-DE-IA.md` | El prompt del reto |
+| `PROMPT-MEJORA-V2.txt` | El prompt de la versión 2 |
 | `instalar.mjs` | Monta el reel sobre un clon de Motion Architect |
 | `reel/src/compositions/AgenteWeb.tsx` | Composición del reel, voz, subtítulos y efectos |
+| `reel/src/compositions/AgenteWebV2.tsx` | La versión 2, con música, sonidos nuevos y efectos |
 | `reel/src/compositions/agente-web/` | Las 8 escenas, el mundo 3D y los tiempos ligados a cada palabra |
 | `reel/src/compositions/Portada.tsx` | Portada del reel |
 | `reel/src/compositions/ContenidoRepo.tsx` | La imagen de arriba |
@@ -53,6 +69,7 @@ Las dos duran 95.8 s y se exportaron en H.264 a 1080 x 1920, 30 fps, con el audi
 | `reel/storyboards/agente-web/` | Hechos, guion y storyboard |
 | `reel/herramientas/` | Voz y subtítulos, tema Brasa, stills, hojas de revisión y volumen final |
 | `reel/public/voz/` | La voz de cada escena y el tiempo de cada palabra |
+| `reel/public/music/`, `reel/public/sfx-v2/` | Música y sonidos de la versión 2, hechos con código |
 | `docs/` | Portadas, esta imagen y el texto del post de Instagram |
 
 ## Cómo reproducirlo
@@ -77,6 +94,8 @@ python3 herramientas/tema.py brasa
 npx remotion render src-brasa/index.ts AgenteWebMundo-vertical out/brasa-bruto.mp4
 bash herramientas/terminar.sh out/brasa-bruto.mp4 out/agente-web-brasa.mp4
 ```
+
+Para la versión 2 cambia `AgenteWebMundo-vertical` por `AgenteWebMundoV2-vertical` en los mismos comandos. La música ya viene incluida. Para componerla otra vez, instala `numpy` y corre `python3 herramientas/musica.py` antes de renderizar.
 
 En Windows usa `py -3` en lugar de `python3`.
 

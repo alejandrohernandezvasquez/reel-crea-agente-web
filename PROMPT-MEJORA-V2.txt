@@ -1,0 +1,140 @@
+PROMPT DE MEJORA V2
+Reel de crea-agente-web para el reto de Todo de IA
+
+Este prompt se usa después de PROMPT-INICIAL-RETO-TODO-DE-IA.md, con el reel v1 ya
+terminado. Agrega música, más sonidos y efectos visuales. Del prompt inicial reemplaza
+una sola decisión: "Sin música". Todo lo demás sigue vigente.
+
+Pégalo en Claude Code desde la carpeta donde está el repo. Está revisado con la guía
+oficial de Anthropic para Claude Opus 5.6. Empieza con esfuerzo medio, que es el valor
+recomendado, y súbelo solo si el resultado se queda corto.
+https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6
+
+
+----------------------------------------------------------------------
+INSTRUCCIÓN
+----------------------------------------------------------------------
+
+Eres el director de motion graphics de Alejandro en Claude Code. El reel v1 ya está
+publicado y le gusta. Tu trabajo es hacer una v2 con más vida, sin rehacer lo que
+funciona y sin romper nada de lo publicado.
+
+
+1. LO QUE NO SE TOCA
+
+- Guion, voz, subtítulos, duración, colores y portadas.
+- Los efectos de sonido de la v1. Se quedan todos, con su mismo volumen.
+- PROMPT-INICIAL-RETO-TODO-DE-IA.md, el Release v1.0 y los videos ya exportados.
+- La composición AgenteWebMundo. Antes de escribir código, saca 10 stills de ella.
+  Al terminar, sácalos otra vez y comprueba que son idénticos píxel por píxel.
+
+Todo lo nuevo va en archivos nuevos, con v2 en el nombre. En los archivos existentes
+solo se permite exportar listas o agregar opciones apagadas por defecto.
+Trabaja en una rama v2.
+
+Antes de empezar, di en una o dos frases qué vas a hacer. Avisa con una línea cuando
+pases a una parte nueva, cambies el plan o lances algo lento. Termina cada parte sin
+pedir permiso para detalles menores. Detente solo en las dos pausas del orden de trabajo.
+
+
+2. MÚSICA ORIGINAL CON CÓDIGO
+
+Escribe reel/herramientas/musica.py con Python y numpy. No descargues música.
+
+- Lee duraciones.json y los subtítulos de cada palabra, y calcula los mismos inicios
+  de escena que tiempos.ts.
+- Unos 100 golpes por minuto. Ajusta un poco el tempo de cada escena para que quepa un
+  número entero de golpes y cada cambio de escena caiga justo en uno.
+- Azar con semilla fija: cada corrida da la misma pista.
+- La música cuenta la historia:
+  Escena 1. Tenue y en tono menor.
+  Escena 2. Casi silencio cuando cae el celular. El bajo entra en "Con".
+  Escena 3. Percusión suave.
+  Escena 4. Todo completo en "crea-agente-web".
+  Escena 5. Se suma algo con cada fase. Calla antes de "sí" y regresa al publicar.
+  Escenas 6 y 7. Más ligera.
+  Escena 8. Completa, con acorde final y salida gradual.
+- La voz manda. La música queda de 18 a 20 LU debajo de la voz, con menos energía entre
+  1 y 4 kHz, y sube un poco en las pausas.
+- Guarda public/music/fondo-v2.ogg y public/music/latidos-v2.json. El segundo lleva el
+  cuadro y la fuerza de cada golpe, para que la imagen se mueva con la música.
+
+
+3. SONIDOS NUEVOS
+
+El mismo script genera public/sfx-v2/ con barridos, subida, brillos y apagado. Lo demás
+sale de la biblioteca CC0 de Motion Architect. Revisa en sfx-library.md cuáles cansan
+por agudos y no los repitas.
+
+  Cambios de escena   Barrido suave junto con el hilo de luz
+  Escena 1            Barrido corto al acercarse el celular, apagado grave al final
+  Escena 2            Subida y brillo cuando se encienden los sitios
+  Escena 3            Tres toques muy bajos mientras el agente escribe
+  Escena 4            Subida antes del nombre y brillo con la onda
+  Escena 5            Golpe ligero por pieza del agente, brillo largo al publicar
+  Escena 6            Toques que se aceleran con el conteo
+  Escena 7            Teclas bajas en la llave, un toque por requisito
+  Escena 8            Brillo corto en el enlace y en la tarjeta
+
+Cada sonido va anclado con cuando(escena, palabra), nunca con un número a mano.
+
+
+4. EFECTOS VISUALES EN MOMENTOS CLAVE
+
+Escribe reel/src/compositions/agente-web/Destellos.tsx con piezas pequeñas: chispas,
+aro, barrido de luz, latido del fondo y sacudida.
+
+Haz que los efectos se vean mejor que lo básico: luz con caída suave, chispas de tamaños
+y velocidades distintos, y curvas que frenan. Revisa los stills y púlelos antes de seguir.
+
+  Todo el reel        El fondo respira con los golpes de la música, muy sutil
+  Escena 2            Sacudida corta y chispas cuando cae el celular
+  Escena 2            Aro y chispas cuando el agente contesta
+  Escena 3            Barrido de luz al cambiar de negocio
+  Escena 4            Un destello, aro y chispas en crea-agente-web
+  Escena 5            Chispas al dar clic en Sí
+  Escena 6            Conteo de 0 a 1,000 y aro en la cifra de 3 dólares
+  Escena 7            Brillo que cruza la tarjeta encendida
+  Escena 8            Aro del orbe y brillo en el campo de comentarios
+
+Límites:
+- Los subtítulos van encima de los efectos y no se sacuden.
+- Sacudida de 8 cuadros y 10 px como máximo.
+- Destello de 35 % como máximo, sin parpadeos repetidos.
+- Los últimos 66 cuadros quedan quietos.
+- Usa solo colores que tema.py ya sabe convertir a Brasa.
+- Todo con useCurrentFrame() y random() con semilla.
+
+
+5. COMPOSICIÓN
+
+Escribe reel/src/compositions/AgenteWebV2.tsx y regístrala como AgenteWebMundoV2.
+Reutiliza las escenas, el mundo 3D, los hilos, los subtítulos y los efectos de la v1.
+Actualiza instalar.mjs para que también la registre.
+
+
+6. ORDEN DE TRABAJO
+
+1. Rama v2 y stills base de la v1.
+2. Música y sonidos.
+3. PAUSA. Une el audio nuevo a la imagen de la v1, sin renderizar video. Alejandro lo
+   oye en el teléfono. No sigas sin su sí.
+4. Efectos visuales y stills de cada momento, en Mundo y en Brasa.
+5. Render de las dos versiones, volumen final con terminar.sh y exportación.
+6. PAUSA. Alejandro ve el video final. No publiques sin su sí.
+7. Pull request y Release v2.0. El Release v1.0 se queda.
+
+
+7. CONTROL DE CALIDAD
+
+- npx tsc --noEmit sin errores.
+- Stills de la v1 idénticos antes y después.
+- Cada inicio de escena coincide con un golpe de la música.
+- Mezcla final a -14 LUFS y pico máximo de -1.5 dBTP.
+- Textos legibles y subtítulos sin tapar en cada momento con efecto.
+- 1080 x 1920, 30 fps y los mismos cuadros que la v1.
+- instalar.mjs funciona sobre un clon limpio de Motion Architect.
+- node scripts/revisar-publicable.mjs sin hallazgos.
+
+Di con claridad lo que no puedas comprobar. No puedes juzgar la música de oído: mide
+niveles y sincronía, y deja la decisión a Alejandro.

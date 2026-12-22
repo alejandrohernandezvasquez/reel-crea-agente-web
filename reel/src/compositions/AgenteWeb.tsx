@@ -10,10 +10,10 @@ import { AGENTE_WEB_DURATION, cuando, ENTRADA, ESCENAS, SALIDA } from "./agente-
 export { AGENTE_WEB_DURATION };
 
 const VISTAS = [Gancho, Contraste, Negocios, Revelado, Montaje, Proteccion, Modelo, Cierre];
-const VISTAS_MUNDO = VISTAS.map((v) => (v === Montaje ? MontajeConstruccion : v));
+export const VISTAS_MUNDO = VISTAS.map((v) => (v === Montaje ? MontajeConstruccion : v));
 
 // Cada trazo sale de donde termina una escena y llega a donde empieza la otra.
-const HILOS = [
+export const HILOS = [
   "M760 640 C980 800 900 300 540 320 S120 420 300 700",
   "M540 620 C980 700 980 300 620 280 S120 300 140 700",
   "M540 1240 C60 1180 40 307 540 307 a193 193 0 0 1 0 386 a193 193 0 0 1 0 -386",
@@ -23,10 +23,10 @@ const HILOS = [
   "M540 1180 C40 1140 60 274 540 274 a138 138 0 0 1 0 276 a138 138 0 0 1 0 -276",
 ];
 
-type Efecto = [escena: number, cuadro: number, archivo: string, volumen: number];
-const tecla = (i: number) => `keyboard/keypress-${String(1 + ((i * 7) % 32)).padStart(3, "0")}.wav`;
+export type Efecto = [escena: number, cuadro: number, archivo: string, volumen: number];
+export const tecla = (i: number) => `keyboard/keypress-${String(1 + ((i * 7) % 32)).padStart(3, "0")}.wav`;
 
-const EFECTOS: Efecto[] = [
+export const EFECTOS: Efecto[] = [
   [1, cuando(1, "precios"), "interface/select_008.ogg", 0.3],
   [1, cuando(1, "servicios"), "interface/select_008.ogg", 0.3],
   [1, cuando(1, "servicios") + 4, "ui/click1.ogg", 0.35],
