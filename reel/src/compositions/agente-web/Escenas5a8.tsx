@@ -125,7 +125,8 @@ export const ESCUDOS: [string, string, number, string][] = [
   ["Tope diario", "Al llegar, deja de gastar", cuando(6, "tope"), "M4 20h16M6.500 16V10M12 16V6.500M17.500 16v-4M4 3h16"],
 ];
 
-export const Proteccion: React.FC = () => {
+/** Con `conteo`, la cifra sube de 0 a 1,000 al decir mil. Lo usa la versión 2. */
+export const Proteccion: React.FC<{ conteo?: boolean }> = ({ conteo = false }) => {
   const frame = useCurrentFrame();
   const out = useSalida(6);
   const con = cuando(6, "Con");
@@ -168,7 +169,7 @@ export const Proteccion: React.FC = () => {
         Con <b style={{ color: "#fff" }}>Claude Haiku</b>
       </Caja>
       <Caja x={90} y={470} w={900} style={{ ...contorno, textAlign: "center", ...entra(frame, cuando(6, "mil")) }}>
-        <div style={{ fontFamily: mono, fontWeight: 800, fontSize: 170, lineHeight: 1.05, letterSpacing: "-0.05em", color: "#fff" }}>1,000</div>
+        <div style={{ fontFamily: mono, fontWeight: 800, fontSize: 170, lineHeight: 1.05, letterSpacing: "-0.05em", color: "#fff" }}>{conteo ? Math.round(1000 * progress(frame, cuando(6, "mil"), 20, ease.in)).toLocaleString("en-US") : "1,000"}</div>
         <div style={{ fontFamily: sans, fontWeight: 600, fontSize: 64, color: "#fff" }}>conversaciones</div>
       </Caja>
       <Caja

@@ -68,6 +68,21 @@ cambia("src/compositions/index.ts", (t) => {
   return conImports.replace(/\n\] as const satisfies/, `\n${entradas}] as const satisfies`);
 });
 
+// 2b. Registrar la versión 2, también si la v1 ya estaba instalada.
+cambia("src/compositions/index.ts", (t) => {
+  if (t.includes("AgenteWebMundoV2")) return t;
+  const entrada = `  {
+    id: "AgenteWebMundoV2",
+    component: AgenteWebMundoV2,
+    durationInFrames: AGENTE_WEB_DURATION,
+    formats: ["vertical"],
+  },
+`;
+  return t
+    .replace(/(import \{[^}]*\} from "\.\/AgenteWeb";)/, '$1\nimport { AgenteWebMundoV2 } from "./AgenteWebV2";')
+    .replace(/\n\] as const satisfies/, `\n${entrada}] as const satisfies`);
+});
+
 // 3. Exportar el Orbe con los demás componentes.
 cambia("src/components/index.ts", (t) =>
   t.includes("./Orbe") ? t : `${t.trimEnd()}\nexport { Orbe } from "./Orbe";\n`,
